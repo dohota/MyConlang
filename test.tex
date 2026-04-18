@@ -1,8 +1,91 @@
-\documentclass{article}
-\usepackage{amsmath}
+\documentclass[12pt,a4paper]{book}
+
+% ---------- Packages ----------
+\usepackage{amsmath, amssymb, amsthm} % Math packages
+\usepackage{geometry}                 % Page layout
+\usepackage{hyperref}                 % Clickable TOC
+\usepackage{graphicx}                 % Images
+
+\geometry{margin=2.5cm}
+
+% ---------- Theorem Environments ----------
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{example}[theorem]{Example}
+
+% ---------- Title ----------
+\title{\Huge A Comprehensive Guide to Mathematics}
+\author{Your Name}
+\date{\today}
+
 \begin{document}
-Hello, LaTeX!
-\[
-E=mc^2
-\]
+
+\frontmatter
+\maketitle
+\tableofcontents
+
+\mainmatter
+
+% ---------- Chapter 1 ----------
+\chapter{Foundations}
+
+\section{Set Theory}
+\begin{definition}
+A set is a collection of distinct objects.
+\end{definition}
+
+\begin{example}
+The set ${1,2,3}$ is a finite set.
+\end{example}
+
+\section{Logic}
+\begin{definition}
+A proposition is a statement that is either true or false.
+\end{definition}
+
+% ---------- Chapter 2 ----------
+\chapter{Algebra}
+
+\section{Linear Algebra}
+\begin{definition}
+A vector space is a set equipped with addition and scalar multiplication.
+\end{definition}
+
+\section{Abstract Algebra}
+\begin{definition}
+A group is a set with an operation satisfying closure, associativity, identity, and invertibility.
+\end{definition}
+
+% ---------- Chapter 3 ----------
+\chapter{Analysis}
+
+\section{Calculus}
+\begin{theorem}
+If a function is differentiable, then it is continuous.
+\end{theorem}
+
+\section{Real Analysis}
+\section{Complex Analysis}
+
+% ---------- Chapter 4 ----------
+\chapter{Geometry and Topology}
+
+\section{Euclidean Geometry}
+\section{Differential Geometry}
+\section{Topology}
+
+% ---------- Chapter 5 ----------
+\chapter{Probability and Statistics}
+
+\section{Probability Theory}
+\section{Statistical Methods}
+
+% ---------- Back Matter ----------
+\backmatter
+
+\chapter{Appendix}
+Additional materials.
+
 \end{document}
